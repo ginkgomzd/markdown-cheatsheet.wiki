@@ -1,4 +1,5 @@
 Welcome to the markdown-cheatsheet wiki!
 
-![cute couple](assets/image.JPG)
+<img src="assets/image.JPG" style="width: 50%"/>
+
 
